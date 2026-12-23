@@ -1,0 +1,16 @@
+command_piping.sh
+directory_management.sh
+env_variables.sh
+example.txt
+example1.txt
+file_descriptor_management.sh
+file_operations.sh
+file_permission.sh
+io_redirection.sh
+io_redirection.sh.save
+job_scheduler.sh
+memory_monitor.sh
+myfile.txt
+output.txt
+process_control_demo.sh
+unix_process_creations.sh

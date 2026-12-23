@@ -1,0 +1,24 @@
+#!/bin/bash
+# Shell Script for Managing Environment Variables
+# Usage: ./env_variables.sh
+# Function to display current environment variables
+display_environment_variables() {
+ echo "Current Environment Variables:"
+ printenv
+ echo ""
+}
+# Function to set and export a new environment variable
+set_environment_variable() {
+ read -p "Enter the name of the environment variable: " var_name
+ read -p "Enter the value of the environment variable: " var_value
+ export "$var_name=$var_value"
+ echo "Environment variable '$var_name' set to '$var_value'."
+ echo ""
+}
+# Function to display all environment variables with env command
+show_env_command() {
+ echo "Displaying environment variables using 'env':"
+ env
+ echo ""
+}
+
